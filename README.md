@@ -7,7 +7,9 @@ Both `moxcms` and `simd-adler32` are used for the image library for the splash s
 ## moxcms
 
 - Removed NEON, SSE, and AVX support.
+- Patch to build with cargo workspace.
 
 ## simd-adler2
 
 - Made compilation function on UEFI targets.
+- Patch to build with cargo workspace.

@@ -10,10 +10,6 @@ repository = "https://github.com/mcountryman/simd-adler32"
 description = "A SIMD-accelerated Adler-32 hash algorithm implementation."
 exclude = ["bench"]
 
-[profile.release]
-debug = true
-opt-level = 2
-
 [[bench]]
 name = "alts"
 path = "bench/alts.rs"
